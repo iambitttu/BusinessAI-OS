@@ -1,6 +1,9 @@
 # BusinessAI OS - Enterprise AI Agent Workforce Orchestrator
 
+![BusinessAI OS Dashboard Console](dashboard_preview.png)
+
 BusinessAI OS is a multi-tenant, secure, production-ready SaaS platform that allows startups, SMBs, and enterprises to create, manage, and deploy multiple specialized AI agents working together as a coordinated digital workforce.
+
 
 ---
 
