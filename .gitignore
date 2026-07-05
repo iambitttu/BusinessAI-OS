@@ -1,0 +1,21 @@
+# Node dependencies
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Python cache & environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+env/
+venv/
+poetry.lock
+
+# Operating System files
+.DS_Store
+Thumbs.db
